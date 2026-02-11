@@ -1,5 +1,3 @@
-# Learning-Probability-Density-Functions-using-data-
-
 # Learning Probability Density Functions Using Data Only
 
 ## 📌 Project Description
